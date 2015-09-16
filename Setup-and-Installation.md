@@ -1,1 +1,1 @@
-Welcome to the branded-auto-updates-for-mainwp wiki!
+![Group Updates List Table](http://goo.gl/rWR4Iz)
