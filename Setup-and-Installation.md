@@ -1,1 +1,1 @@
-![Group Updates List Table](http://goo.gl/rWR4Iz)
+![Group Updates List Table](http://goo.gl/Cb6vyQ)
