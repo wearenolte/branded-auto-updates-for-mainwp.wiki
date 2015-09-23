@@ -1,1 +1,0 @@
-![Setup](https://goo.gl/Edr5M4)
